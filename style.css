@@ -1,0 +1,115 @@
+      /* ===== Base Layout ===== */
+      body {
+        font-family: "Poppins", sans-serif;
+        overflow-x: hidden;
+        margin: 0;
+        padding: 0;
+      }
+
+      .main-container {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 60px 80px;
+        flex-wrap: wrap;
+        min-height: 100vh;
+        box-sizing: border-box;
+      }
+
+      .content h1 {
+        font-weight: 800;
+        margin-bottom: 20px;
+        font-family: Arial Black, sans-serif;
+      }
+
+      .content p {
+        color: #555;
+        margin-bottom: 20px;
+        font-size: 1rem;
+      }
+
+      .content h4 {
+        font-weight: 600;
+        margin-bottom: 15px;
+      }
+
+      .content input {
+        padding: 10px;
+        width: 250px;
+        border-radius: 8px;
+        border: 1px solid #ccc;
+        margin-right: 10px;
+        max-width: 100%;
+      }
+
+      .content button {
+        border-radius: 8px;
+        border: 1px solid black;
+        background-color: black;
+        color: white;
+        height: 40px;
+        width: 150px;
+        transition: 0.3s ease;
+      }
+
+      .content button:hover {
+        background-color: transparent;
+        border: 2px solid black;
+        color: black;
+      }
+
+      .img img {
+        width: 100%;
+        max-width: 400px;
+      }
+
+      footer {
+        background-color: black;
+        color: white;
+        padding: 20px 0;
+        text-align: center;
+        font-size: 0.9rem;
+      }
+
+      footer ul {
+        padding: 0;
+        margin: 0;
+        list-style-type: none;
+      }
+
+      /* ===== Responsive Design ===== */
+      @media (max-width: 992px) {
+        .main-container {
+          flex-direction: column;
+          text-align: center;
+          padding: 40px 20px;
+        }
+
+        .content input,
+        .content button {
+          width: 100%;
+          margin: 10px 0;
+        }
+
+        .img {
+          margin-top: 40px;
+        }
+
+        .img img {
+          max-width: 300px;
+        }
+      }
+
+      @media (max-width: 576px) {
+        .content h1 {
+          font-size: 1.7rem;
+        }
+
+        .content p {
+          font-size: 0.95rem;
+        }
+
+        footer {
+          font-size: 0.8rem;
+        }
+      }
